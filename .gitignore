@@ -1,0 +1,12 @@
+# Student data
+data/
+students.txt
+students-backup.txt
+
+# IntelliJ files
+.idea/
+*.iml
+
+# Compiled Java files
+out/
+*.class
