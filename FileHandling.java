@@ -38,6 +38,8 @@ public class FileHandling {
       Path tempDirectory = parent != null
         ? parent
         : Paths.get(".").toAbsolutePath();
+        Path tempFile = Files.createTempFile(
+        tempDirectory, "students-", ".tmp");
         try {
             List<String> lines = new ArrayList<>();
             for (Student student : students) lines.add(student.toFileRecord());
