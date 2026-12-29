@@ -37,8 +37,7 @@ public class FileHandling {
 
        Path tempDirectory = parent != null
         ? parent
-        : Path.of(".").toAbsolutePath();
-
+        :: Paths.get(".").toAbsolutePath();
 Path tempFile = Files.createTempFile(tempDirectory, "students-", ".tmp");
         boolean moved = false;
         try {
