@@ -25,7 +25,9 @@ StudentRecordManagementSystem/
 4. Click the green Run icon beside `main`.
 
 ## Run using terminal
+
 From the project folder:
+
 ```bash
 javac -d out src/*.java
 java -cp out Main
