@@ -35,7 +35,11 @@ public class FileHandling {
         Path parent = dataFile.getParent();
         if (parent != null) Files.createDirectories(parent);
 
-        Path tempFile = Files.createTempFile(parent, "students-", ".tmp");
+       Path tempDirectory = parent != null
+        ? parent
+        : Path.of(".").toAbsolutePath();
+
+Path tempFile = Files.createTempFile(tempDirectory, "students-", ".tmp");
         boolean moved = false;
         try {
             List<String> lines = new ArrayList<>();
