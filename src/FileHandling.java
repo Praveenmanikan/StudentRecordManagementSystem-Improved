@@ -40,6 +40,7 @@ public class FileHandling {
         : Paths.get(".").toAbsolutePath();
         Path tempFile = Files.createTempFile(
         tempDirectory, "students-", ".tmp");
+        boolean moved = false;
         try {
             List<String> lines = new ArrayList<>();
             for (Student student : students) lines.add(student.toFileRecord());
