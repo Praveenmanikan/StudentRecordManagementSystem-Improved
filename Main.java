@@ -70,7 +70,7 @@ public class Main {
             System.out.println("No student records found.");
             return;
         }
-        System.out.println("\\nStudent records:");
+        System.out.println("\nStudent records:");
         for (Student student : students) System.out.println(student);
     }
 
